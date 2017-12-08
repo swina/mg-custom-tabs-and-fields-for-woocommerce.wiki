@@ -1,7 +1,7 @@
 # Custom Tabs & Fields for Woocommerce wiki!
 
 ### Contents
-1. Requirements
+1. [Requirements](https://github.com/swina/mg-custom-tabs-and-fields-for-woocommerce/wiki/Requirements)
 2. Installation
 3. How to start
 4. Create your custom fields
