@@ -11,7 +11,7 @@ You will have list of all defined custom fields (list will be empty after first 
 * **Custom Tab**: custom tab assigned to the custom field (_assignment is done thru custom tabs manager_)
 * **Product Page Meta**: field will be queue to the product meta section
 * **Trash Icon**: delete custom fields
-* **Bars Icon**: you can drag and drop to set the output order of the custom field
+* **Bars Icon**: you can drag and drop to set the output order of the custom field (_just drag the row to set your custom order output of the custom fields_)
 
 ### Custom Fields Layout settings
 This options sets the layout setting of the custom fields output in the front page.
