@@ -14,6 +14,6 @@ You will have list of all defined custom fields (list will be empty after first 
 
 ### Custom Fields Layout settings
 This options sets the layout setting of the custom fields output in the front page.
-* **Table**: Custom fields will be displayed in a table format with 1 column for the custom field label and 1 column for data
-* **Paragraph**: Custom fields will be displayed as paragraph with heading for the label and normal text
+* **Table**: Custom fields will be displayed in a table format with 1 column for the custom field label and 1 column for data (css class is `mood_custom_fields_table`)
+* **Paragraph**: Custom fields will be displayed as paragraph with heading for the label and normal text (css class is `mood_custom_fields_wrap`)
 
