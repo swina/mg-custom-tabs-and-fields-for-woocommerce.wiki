@@ -7,7 +7,8 @@ You will have list of all defined custom fields (list will be empty after first 
 * **Field label**: label of the field displayed in the frontend
 * **Enabled**: display custom field or not
 * **Description Tab**: custom field will be queued to the description tab of the product page
-* **Custom Tab**: custom tab assigned to the custom field
+    (_If you assign a custom field to the default description tab and to custom tab they will be displayed in both tabs_)
+* **Custom Tab**: custom tab assigned to the custom field (_assignment is done thru custom tabs manager_)
 * **Product Page Meta**: field will be queue to the product meta section
 * **Trash Icon**: delete custom fields
 * **Bars Icon**: you can drag and drop to set the output order of the custom field
