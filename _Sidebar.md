@@ -11,3 +11,7 @@
 [Custom Tabs](https://github.com/swina/mg-custom-tabs-and-fields-for-woocommerce/wiki/Custom-Tabs)
 
 [Tools](https://github.com/swina/mg-custom-tabs-and-fields-for-woocommerce/wiki/Tools)
+
+[Support](https://github.com/swina/mg-custom-tabs-and-fields-for-woocommerce/issues)
+
+[Support](https://github.com/swina/mg-custom-tabs-and-fields-for-woocommerce/blob/master/LICENSE)
