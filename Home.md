@@ -5,6 +5,7 @@
 2. [Installation](https://github.com/swina/mg-custom-tabs-and-fields-for-woocommerce/wiki/Requirements-&-Installation)
 3. [Why to use Custom Tabs & Fields](https://github.com/swina/mg-custom-tabs-and-fields-for-woocommerce/wiki/Why-to-use-Custom-Tabs-&-Fields)
 4. [Custom fields (meta-data)](https://github.com/swina/mg-custom-tabs-and-fields-for-woocommerce/wiki/Create-Custom-Fields)
-5. Create your custom tabs
-6. Add custom tabs to product categories
-7. Add custom fields to your product
+5. [Custom tabs](https://github.com/swina/mg-custom-tabs-and-fields-for-woocommerce/wiki/Custom-Tabs)
+6. [Tools](https://github.com/swina/mg-custom-tabs-and-fields-for-woocommerce/wiki/Tools)
+7. [Support](https://github.com/swina/mg-custom-tabs-and-fields-for-woocommerce/wiki/Support)
+8. [License](https://github.com/swina/mg-custom-tabs-and-fields-for-woocommerce/wiki/License)
