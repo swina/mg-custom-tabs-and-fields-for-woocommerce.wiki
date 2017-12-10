@@ -7,3 +7,5 @@
 [Dashboard](https://github.com/swina/mg-custom-tabs-and-fields-for-woocommerce/wiki/Dashboard)
 
 [Custom Fields](https://github.com/swina/mg-custom-tabs-and-fields-for-woocommerce/wiki/Custom-Fields-(product-meta-data))
+
+[Custom Tabs](https://github.com/swina/mg-custom-tabs-and-fields-for-woocommerce/wiki/Custom-Tabs)
